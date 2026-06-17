@@ -1,0 +1,15 @@
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\bin\Debug\net10.0\BankingSystem.exe
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\bin\Debug\net10.0\BankingSystem.deps.json
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\bin\Debug\net10.0\BankingSystem.runtimeconfig.json
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\bin\Debug\net10.0\BankingSystem.dll
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\bin\Debug\net10.0\BankingSystem.pdb
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.AssemblyInfoInputs.cache
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.AssemblyInfo.cs
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.sourcelink.json
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.dll
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\refint\BankingSystem.dll
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.pdb
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\BankingSystem.genruntimeconfig.cache
+C:\Users\Victus\Desktop\dotnet_learning_module\BankingSystem\obj\Debug\net10.0\ref\BankingSystem.dll
